@@ -1,0 +1,3 @@
+/home/riiha/drive_storage/autodidact_learning/indie_dev/android_app/video_compressor/c_and_cpp/video_compressor_libvpx/build/CMakeFiles/vp9_transcoder.dir
+/home/riiha/drive_storage/autodidact_learning/indie_dev/android_app/video_compressor/c_and_cpp/video_compressor_libvpx/build/CMakeFiles/edit_cache.dir
+/home/riiha/drive_storage/autodidact_learning/indie_dev/android_app/video_compressor/c_and_cpp/video_compressor_libvpx/build/CMakeFiles/rebuild_cache.dir
